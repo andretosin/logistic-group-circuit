@@ -27,6 +27,10 @@ The refresh interval is configurable under **Settings → Map**: *Logistic group
 - Factorio 2.0+ (base game). Logistic groups are a base 2.0 feature.
 - Space Age (optional) — only needed for the quality pass-through to have an effect.
 
+## Localization
+
+Available in: English, Português (Brasil), Deutsch, Русский, Français, Español, 简体中文, 日本語, Polski, Čeština, Українська.
+
 ## Technical Notes
 
 - Prototypes are built in `prototypes/entity.lua` by reusing the base constant-combinator and repointing the body sprite/icon to a green, hue-shifted copy in `graphics/`.
