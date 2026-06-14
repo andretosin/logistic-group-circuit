@@ -50,8 +50,8 @@ local recipe = {
   enabled = false,
   energy_required = 0.5,
   ingredients = {
-    { type = "item", name = "constant-combinator", amount = 1 },
     { type = "item", name = "electronic-circuit", amount = 2 },
+    { type = "item", name = "copper-cable", amount = 5 },
   },
   results = { { type = "item", name = "lgc-combinator", amount = 1 } },
 }
