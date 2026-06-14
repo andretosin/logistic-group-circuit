@@ -52,6 +52,7 @@ Pushes to `develop` build the same versioned zip as a workflow artifact for loca
 
 ## Version History
 
+- `1.0.1` - Recipe is now crafted from raw components (electronic circuits + copper cable) instead of consuming a constant combinator.
 - `1.0.0` - Initial release: Logistic Group Combinator that drives a logistic group's item requests from circuit signals; green hue-shifted sprite and icon; packaging scripts and CI workflows.
 
 Maintainer note: whenever `info.json` version changes for a release, append a new section to the top of `changelog.txt` using the custom tags `Changes`, `Bugfixes`, and `Info`.
