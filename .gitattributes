@@ -1,0 +1,5 @@
+# Normalize line endings. Keep shell scripts LF so the Linux CI runners can
+# execute them (CRLF would break `bash scripts/*.sh`). PNGs stay binary.
+* text=auto
+*.sh text eol=lf
+*.png binary

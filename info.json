@@ -1,0 +1,11 @@
+{
+  "name": "logistic-group-circuit",
+  "version": "1.0.0",
+  "title": "Logistic Group Circuit Combinator",
+  "author": "André Luiz Tosin",
+  "factorio_version": "2.0",
+  "description": "Adds a combinator that drives the contents of a logistic group from circuit network signals. Wire item signals into it, assign its section to a logistic group, and the signal values become the requested amounts for that group everywhere it is used.",
+  "dependencies": [
+    "base >= 2.0.0"
+  ]
+}

@@ -1,0 +1,9 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 14. 06. 2026
+  Changes:
+    - Initial release.
+    - Added the Logistic Group Combinator: drives a logistic group's item requests from circuit network signals.
+    - Green, hue-shifted combinator sprite and icon to tell it apart from the vanilla constant combinator.
+  Info:
+    - Initial setup of mod metadata, locale, graphics, packaging scripts, and CI workflows.
